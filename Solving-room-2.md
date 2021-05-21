@@ -1,3 +1,3 @@
-# Objects:
-* A rope hidden inside the clothes on the left-hand side of the room
-* A bag of coins inside the chest
+1. Click on the clothes on the left, grab the rope
+2. Click on the chest, set the lock to 72, grab the bag of coins
+
